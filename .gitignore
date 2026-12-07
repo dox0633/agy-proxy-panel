@@ -1,0 +1,47 @@
+# ---- 凭据 / OAuth / 敏感配置 ----
+.secrets/
+.token_tmp.json
+*.token
+*token*.json
+config-nf.yaml
+config-selected.yaml
+config-scan.yaml
+temp_*.yaml
+
+# ---- 运行态与本地状态（含用户选点与出口 IP 缓存）----
+.egress_binding.json
+.inet_pac_backup.json
+panel_state.json
+panel_state.json.bak*
+ip_knowledge.json
+ip_knowledge.json.bak*
+panel_crash.log
+launch_log.txt
+*.log
+agy-proxy.cmd
+
+# ---- 历史备份与调试产物 ----
+*.bak
+*.bak*
+backup_*/
+_backup_*/
+_bak_*/
+_snapshot_*/
+_agy-backup/
+node_test_backup_*/
+hosts-backups/
+scriptjs-backups/
+downloads/
+.tmp/
+*_report.json
+*_result.json
+*_probe.json
+*_final.json
+snap__*.html
+
+# ---- Python 构建产物 ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
